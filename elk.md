@@ -34,4 +34,4 @@
    - `(jakarta OR apache) AND website`  either "jakarta" or "apache" and "website"
    - `title:(+return +"pink panther")` a title that contains both the word "return" and the phrase "pink panther"
 10. Escaping Special Characters
-   - `+ - && || ! ( ) { } [ ] ^ " ~ * ? : \`
+    - `+ - && || ! ( ) { } [ ] ^ " ~ * ? : \`
