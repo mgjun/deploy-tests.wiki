@@ -59,7 +59,7 @@ Elasticsearch是Lucene的封装，为其提供了REST API的操作接口，开�
    ~~~~
    同一个Index里面的Document，不要求有相同的结构，但是最好保持相同，这样有利于提高搜索效率。
 4. Type \
-   Document 可以分组，比如weather这个Index里面，可以按城市分组，也可以按气候分组。它是虚拟的逻辑分组，***用来过滤Document***
+   Document 可以分组，比如weather这个Index里面，可以按城市分组，也可以按气候分组。它是虚拟的逻辑分组，**用来过滤Document。** \
    列出每个 Index 所包含的 Type.
    ~~~~
    $ curl 'localhost:9200/_mapping?pretty=true'
@@ -111,3 +111,5 @@ Elasticsearch是Lucene的封装，为其提供了REST API的操作接口，开�
 
 - 参考文档
   - [全文搜索引擎 Elasticsearch 入门教程](http://www.ruanyifeng.com/blog/2017/08/elasticsearch.html)
+  - [ElasticSearch 官方手册](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
+  - [A Practical Introduction to Elasticsearch](https://www.elastic.co/cn/blog/a-practical-introduction-to-elasticsearch)
