@@ -1,5 +1,4 @@
-## ELK 相关组件介绍
-#### Apache Lucene语法
+## Apache Lucene语法
 1. terms(包含single terms和phrases)
    - single term: `"hello"` or `"test"` 
    - phrase: `"hello dolly"`
