@@ -1,12 +1,12 @@
 ## ELK 相关组件介绍
 #### Apache Lucene语法
 1. terms(包含single terms和phrases)
-   > single term: `"hello"` or `"test"` \
-   > phrase: `"hello dolly"`
+   - single term: `"hello"` or `"test"` 
+   - phrase: `"hello dolly"`
 2. fields
-   > `title:"The Right Way" AND text:go` \
-   > `title:"Do it right" AND right`\
-   > Note: The field is only valid for the term that it directly precedes, so the query `title:Do it right` Will only find "Do" in the title field. It will find "it" and "right" in the default field (in this case the text field).
+   - `title:"The Right Way" AND text:go`
+   - `title:"Do it right" AND right`
+   - Note: The field is only valid for the term that it directly precedes, so the query `title:Do it right` Will only find "Do" in the title field. It will find "it" and "right" in the default field (in this case the text field).
 3. Wildcard Searches
    - Lucene supports single and multiple character wildcard searches within single terms (not within phrase queries).
    - single character wildcard search use the "?" symbol.
